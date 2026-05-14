@@ -1,0 +1,31 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    font-feature-settings: 'cv11', 'ss01';
+  }
+  body {
+    @apply bg-slate-50 text-slate-900 antialiased;
+    @apply dark:bg-slate-950 dark:text-slate-100;
+    font-variant-numeric: tabular-nums;
+  }
+  /* Recharts default text is hard-coded `fill: #666`. Override via CSS so it
+     responds to the active theme. */
+  .recharts-cartesian-axis-tick text,
+  .recharts-legend-item-text,
+  .recharts-label,
+  .recharts-text {
+    fill: currentColor;
+  }
+  .recharts-cartesian-grid line {
+    stroke: rgb(226 232 240 / 0.7);
+  }
+  .dark .recharts-cartesian-grid line {
+    stroke: rgb(51 65 85 / 0.6);
+  }
+  .recharts-tooltip-wrapper {
+    outline: none;
+  }
+}

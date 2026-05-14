@@ -1,0 +1,12 @@
+node_modules
+dist
+build
+.env
+.env.local
+.env local
+*.local
+.DS_Store
+.keboola
+.vscode
+.claude
+manifest.local.json

@@ -1,0 +1,36 @@
+{
+  "name": "keboola-olist-reporting-app",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Sample Keboola JS Data App: 10 reports over the Olist Brazilian E-commerce bucket.",
+  "scripts": {
+    "dev": "concurrently -k -n vite,api -c blue,magenta \"API_PORT=3030 vite\" \"PORT=3030 node server/index.js\"",
+    "build": "vite build && tsc --noEmit",
+    "start": "NODE_ENV=production node server/index.js",
+    "preview": "node server/index.js"
+  },
+  "dependencies": {
+    "@keboola/query-service": "^0.1.4",
+    "compression": "^1.7.4",
+    "dotenv": "^16.4.5",
+    "express": "^4.19.2"
+  },
+  "devDependencies": {
+    "@types/compression": "^1.7.5",
+    "@types/express": "^4.17.21",
+    "@types/node": "^20.12.7",
+    "@types/react": "^18.3.3",
+    "@types/react-dom": "^18.3.0",
+    "@vitejs/plugin-react": "^4.3.1",
+    "autoprefixer": "^10.4.19",
+    "concurrently": "^8.2.2",
+    "postcss": "^8.4.38",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "recharts": "^2.12.7",
+    "tailwindcss": "^3.4.4",
+    "typescript": "^5.4.5",
+    "vite": "^5.2.13"
+  }
+}
